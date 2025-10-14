@@ -26,5 +26,18 @@ Para enfrentar esses desafios, foi criado o Recicla Mais, uma iniciativa que vis
 
 
 ### Telas do Figma
-<img width="200" height="450" alt="Cadastro" src="https://github.com/user-attachments/assets/6ce44d28-55b0-4490-bc53-6ec2bf8df1b5" />
+<img width="200" height="450" alt="Cadastro" src="https://github.com/user-attachments/assets/013989df-d151-4ca5-8a3a-64b04540506e" />
+<img width="200" height="450" alt="Início" src="https://github.com/user-attachments/assets/530d277e-e6d4-481d-a578-d58f1dc07f30" />
+<img width="200" height="450" alt="Perfil" src="https://github.com/user-attachments/assets/ab5931de-0077-4ca7-a5aa-f0978715d5d0" />
+<img width="200" height="450" alt="Resgate cupom" src="https://github.com/user-attachments/assets/a7b537de-e87f-490e-b3f9-0936501a993f" />
+<img width="200" height="450" alt="Meus cupons" src="https://github.com/user-attachments/assets/76451f0b-797b-4151-97db-f7376c808879" />
+<img width="200" height="450" alt="Cupon" src="https://github.com/user-attachments/assets/b196d314-8ca7-454a-a35e-2a997dad4412" />
+<img width="200" height="450" alt="Listagem de pontos" src="https://github.com/user-attachments/assets/ee266bb0-1067-4dd2-8dae-b1db0cf3f29d" />
+<img width="200" height="450" alt="Admin usuários" src="https://github.com/user-attachments/assets/dfeffee4-8b25-4e79-8e69-e298e07fbc14" />
+<img width="200" height="450" alt="Buscar cupom" src="https://github.com/user-attachments/assets/3392da2c-9fd4-4791-9fae-a331f795480d" />
+<img width="200" height="450" alt="Admin resgate cupom" src="https://github.com/user-attachments/assets/105a5e78-9fc3-48c0-adfd-30867b595cb7" />
+
+
+
+
 
