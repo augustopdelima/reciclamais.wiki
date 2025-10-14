@@ -14,7 +14,15 @@ Para enfrentar esses desafios, foi criado o Recicla Mais, uma iniciativa que vis
 * Transformar aquilo que é visto como lixo em benefícios.
 
 ### Funcionalidades
-Lista de requisitos funcionais aqui
+* Autenticação (email / Google).
+* Perfil do usuário com saldo de pontos e histórico simples.
+* Tela para o admin visualizar usuários e injetar pontos manualmente (motivo/comentário).
+* Mecanismo de resgate: usuário troca pontos por cupom de desconto (código alfanumérico gerado).
+* Listagem de cupons do usuário (ativos / usados / expirados).
+* Mapa/lista de pontos de coleta (opcional — apenas para informação).
+* Notificações básicas: crédito de pontos e cupom gerado.
 
 ### Estudo de viabilidade
-Botar um pouco do estudo de viabilidade aqui
+
+
+### Telas do Figma
