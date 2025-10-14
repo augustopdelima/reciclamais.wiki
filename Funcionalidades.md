@@ -1,4 +1,4 @@
-### Principais funcionalidades
+# Principais funcionalidades
 * Autenticação (email / Google).
 * Perfil do usuário com saldo de pontos e histórico simples.
 * Tela para o admin visualizar usuários e injetar pontos manualmente (motivo/comentário).
@@ -7,7 +7,7 @@
 * Mapa/lista de pontos de coleta (opcional — apenas para informação).
 * Notificações básicas: crédito de pontos e cupom gerado.
 
-### Telas do Figma
+# Telas do Figma
 <img width="200" height="450" title="Cadastro" src="https://github.com/user-attachments/assets/013989df-d151-4ca5-8a3a-64b04540506e" />
 <img width="200" height="450" title="Início" src="https://github.com/user-attachments/assets/530d277e-e6d4-481d-a578-d58f1dc07f30" />
 <img width="200" height="450" title="Perfil" src="https://github.com/user-attachments/assets/ab5931de-0077-4ca7-a5aa-f0978715d5d0" />
