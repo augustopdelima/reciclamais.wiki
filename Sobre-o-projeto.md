@@ -1,6 +1,3 @@
-# Recicla+
-<img width="332" height="332" alt="image" src="https://github.com/user-attachments/assets/ce02b593-7d4a-4bda-bd4c-6fa99d37502e" />
-
 Grupo: Augusto Pasquali, Diogo Krupp, Gabriel Fleck e Lucas Pacheco
 
 ### Problema e justificativa
