@@ -26,3 +26,5 @@ Para enfrentar esses desafios, foi criado o Recicla Mais, uma iniciativa que vis
 
 
 ### Telas do Figma
+<img width="412" height="917" alt="Cadastro" src="https://github.com/user-attachments/assets/6ce44d28-55b0-4490-bc53-6ec2bf8df1b5" />
+
