@@ -7,7 +7,11 @@ A falta de sustentabilidade na sociedade contemporânea é uma realidade evident
 Para enfrentar esses desafios, foi criado o Recicla Mais, uma iniciativa que visa estimular a prática do descarte correto de resíduos domésticos. Através de cupons de desconto em estabelecimentos locais, o projeto não só beneficia os cidadãos, incentivando-os a participar ativamente da coleta seletiva, mas também contribui para o crescimento dos comércios da região, ao atrair novos clientes de forma sustentável.
 
 ### Objetivos
-Lista de objetivos aqui
+* Incentivar a prática da coleta seletiva.
+* Conectar cidadãos e estabelecimentos em uma rede colaborativa.
+* Fortalecer o comércio local.
+* Promover a sustentabilidade ambiental.
+* Transformar aquilo que é visto como lixo em benefícios.
 
 ### Funcionalidades
 Lista de requisitos funcionais aqui
