@@ -1,8 +1,16 @@
 # Custos
-Pôr conteúdo.
+## Equipe e custo de operações
+## Custos operacionais
+## Custo total
 
 # Cenários
-Pôr conteúdo.
+## Contexto
+## Valores Cobrados
+## Tabela de parcerias necessárias para manter o aplicativo
 
 # Materiais
-Pôr conteúdo.
+## Cobre (cabos limpos)
+## Alumínio (latinhas)
+## LDPE (filmes e sacos plásticos)
+## HDPE (PEAD, embalagens rígidas)
+## PET (garrafas limpas)
