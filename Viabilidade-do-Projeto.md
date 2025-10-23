@@ -31,3 +31,33 @@ O aplicativo foi desenvolvido com foco em incentivar a reciclagem de materiais q
 **5. PET (garrafas limpas)**
 * Embora o lucro líquido seja menor em relação aos outros materiais, o PET foi mantido no programa devido à sua ampla disponibilidade e ao alto impacto ambiental positivo quando reciclado.
 O sistema de pontos foi ajustado para manter equilíbrio entre incentivo ao usuário e segurança financeira do parceiro.
+
+## Tabela de pontos por lucro
+
+De forma a não gerar prejuízo ao parceiro e manter o interesse em pontos, foi adotado só comprometer apenas 60% do lucro sobre a venda dos materiais recicláveis.
+
+| Material | Lucro Médio por Parceiro | Lucro (60%) | Pontos por 1kg |
+|-----------|--------------------------|--------------|----------------|
+| **Cobre** | R$ 21,00/kg | R$ 12,60 | 1.260 |
+| **Alumínio** | R$ 6,00/kg | R$ 3,60 | 360 |
+| **LDPE (plástico filme, sacos)** | R$ 2,50/kg | R$ 1,50 | 150 |
+| **HDPE (embalagens de leite)** | R$ 1,50/kg | R$ 0,90 | 90 |
+| **PET (garrafas)** | R$ 0,20/kg | R$ 0,12 | 12 |
+
+> Observação:
+> Considerando que 1 ponto equivale a R$ 0,01 (1 centavo)
+
+## Fórmula para calcular valor do cupom
+
+A pontuação é calculada com base no valor da compra e no percentual de desconto aplicado pelo parceiro.
+
+_Pontos = [Valor da compra × (%desconto / 100)] × 300_
+
+### Tabela de exemplo de valor de cupons:
+| Desconto| Valor Compra| Valor Desconto| Valor em pontos| Kg PET| Kg HDPE| Kg LDPE| Kg Alumínio| Kg Cobre|
+|---------|-------------|---------------|----------------|-------|--------|--------|------------|---------|
+| 5% | R$50,00 | R$2,50 | 750 | 62,5 | 8,3 | 5 | 2,1 | 0,6 |
+| 10% | R$100,00 | R$10,00 | 3000 | 250 | 33,3 | 20 | 8,3 | 2,4 | 
+| 15% | R$250,00 | R$37,50 | 11250 | 937,5 | 125 | 75 | 31,3 | 8,9 |
+
+
