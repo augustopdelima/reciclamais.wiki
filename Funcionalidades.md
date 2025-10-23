@@ -1,11 +1,11 @@
-# Principais funcionalidades
+# Principais funcionalidades das telas demonstradas
 * Autenticação (email / Google).
 * Perfil do usuário com saldo de pontos e histórico simples.
 * Tela para o admin visualizar usuários e injetar pontos manualmente (motivo/comentário).
 * Mecanismo de resgate: usuário troca pontos por cupom de desconto (código alfanumérico gerado).
 * Listagem de cupons do usuário (ativos / usados / expirados).
 * Mapa/lista de pontos de coleta (opcional — apenas para informação).
-* Notificações básicas: crédito de pontos e cupom gerado.
+
 
 # Telas do Figma
 <img width="200" height="450" title="Cadastro" src="https://github.com/user-attachments/assets/013989df-d151-4ca5-8a3a-64b04540506e" />
