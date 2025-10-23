@@ -48,21 +48,13 @@ A falta de sustentabilidade na sociedade atual é um desafio evidente. O descart
 
 ## Funcionalidades Principais
 
-* Cadastro/Login.
-
-* Perfil do usuário (histórico de entregas, saldo de pontos, cupoms disponíveis).
-
-* Mapa de pontos de coleta.
-
-* Registro de entrega pelo parceiro.
-
-* Catálogo de recompensas e resgates (descontos, cupons).
-
-* Painel do parceiro (receber entregas, validar, contabilizar kg/pontos, tipo do material).
-
-* Notificações push (promoções, incentivações)
-
-* Relatórios (kg coletados, número de usuários ativos, resgates realizados).
+* Autenticação (email / Google).
+* Perfil do usuário com saldo de pontos e histórico simples.
+* Tela para o admin visualizar usuários e injetar pontos manualmente (motivo/comentário).
+* Mecanismo de resgate: usuário troca pontos por cupom de desconto (código alfanumérico gerado).
+* Listagem de cupons do usuário (ativos / usados / expirados).
+* Mapa/lista de pontos de coleta (opcional — apenas para informação).
+* Notificações básicas: crédito de pontos e cupom gerado.
 
 ## Recompensas e Parcerias
 
