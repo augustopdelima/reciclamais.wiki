@@ -58,7 +58,7 @@ A falta de sustentabilidade na sociedade atual é um desafio evidente. O descart
 
 ## Recompensas e Parcerias
 
-Faixa de descontos: 5% a 15% em compras de até R$250,00 ou mais.
+Faixa de descontos: 5% a 15% em compras de até R$250,00.
 
 Cobrança de cerca de R$1000,00 para fechar parceria com um estabelecimento, com a possibilidade de inserção de propagandas no aplicativo, indicações dos pontos de coleta, entre outros.
 
