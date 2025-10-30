@@ -56,6 +56,13 @@ A falta de sustentabilidade na sociedade atual é um desafio evidente. O descart
 * Mapa/lista de pontos de coleta (opcional — apenas para informação).
 * Notificações básicas: crédito de pontos e cupom gerado.
 
+## Tecnologias utilizadas
+
+* Flutter
+* Firebase Authentication
+* Cloud Firestore
+* Firebase Cloud Messaging
+
 ## Recompensas e Parcerias
 
 Faixa de descontos: 5% a 15% em compras de até R$250,00.
@@ -69,3 +76,15 @@ Programa de destaque para parceiros.
 Cidadãos da zona urbana interessados em sustentabilidade e economia local.
 
 Estabelecimentos locais e redes de comércio que buscam visibilidade.
+
+## Comparação do aplicativo com os demais presentes no mercado
+
+
+| Funcionalidade | Recicla+ | Ecoari | Ecolove | RecicleAqui | RECICLOS |
+|----------------|----------|--------|---------|-------------|----------|
+| **Aceita utensílios de metal** | Sim | Sem informação | Sem informação | Sem informação | Sem informação 
+| **Aceita HDPE/LDPE** | Sim | Parcial | Parcial | Parcial | Não |
+| **Troca de pontos por desconto** | Sim (foco) | Sim | Sim | Não | Não (prêmios e sorteios) |
+| **Ferramenta de marketing para parceiros** | Sim | Sim | Sim | Sim | Sim |
+| **Localização de pontos parceiros** | Sim | Sim | Sim | Sim | Sim |
+| **Plataforma de disponibilidade** | IOs e Android | IOs e Android | Android | Android | IOs e Android |
