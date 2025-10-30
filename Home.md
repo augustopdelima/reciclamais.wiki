@@ -71,12 +71,6 @@ Cobrança de cerca de R$1000,00 para fechar parceria com um estabelecimento, com
 
 Programa de destaque para parceiros.
 
-## Público-alvo
-
-Cidadãos da zona urbana interessados em sustentabilidade e economia local.
-
-Estabelecimentos locais e redes de comércio que buscam visibilidade.
-
 ## Comparação do aplicativo com os demais presentes no mercado
 
 
@@ -88,3 +82,9 @@ Estabelecimentos locais e redes de comércio que buscam visibilidade.
 | **Ferramenta de marketing para parceiros** | Sim | Sim | Sim | Sim | Sim |
 | **Localização de pontos parceiros** | Sim | Sim | Sim | Sim | Sim |
 | **Plataforma de disponibilidade** | IOs e Android | IOs e Android | Android | Android | IOs e Android |
+
+## Público-alvo
+
+Cidadãos da zona urbana interessados em sustentabilidade e economia local.
+
+Estabelecimentos locais e redes de comércio que buscam visibilidade.
