@@ -81,7 +81,7 @@ Programa de destaque para parceiros.
 | **Troca de pontos por desconto** | Sim (foco) | Sim | Sim | Não | Não (prêmios e sorteios) |
 | **Ferramenta de marketing para parceiros** | Sim | Sim | Sim | Sim | Sim |
 | **Localização de pontos parceiros** | Sim | Sim | Sim | Sim | Sim |
-| **Plataforma de disponibilidade** | IOs e Android | IOs e Android | Android | Android | IOs e Android |
+| **Plataforma de disponibilidade** | Android | IOs e Android | Android | Android | IOs e Android |
 
 ## Público-alvo
 
