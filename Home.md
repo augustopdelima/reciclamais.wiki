@@ -51,7 +51,7 @@ A falta de sustentabilidade na sociedade atual é um desafio evidente. O descart
 * Tela para o admin visualizar usuários e injetar pontos manualmente (motivo/comentário).
 * Mecanismo de resgate: usuário troca pontos por cupom de desconto (código alfanumérico gerado).
 * Listagem de cupons do usuário (ativos/usados).
-* Mapa/lista de pontos de coleta (opcional — apenas para informação).
+* Mapa/lista de pontos de coleta.
 
 ## Tecnologias utilizadas
 
