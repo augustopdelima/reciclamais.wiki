@@ -1,16 +1,14 @@
 Grupo: Augusto Pasquali, Diogo Krupp, Gabriel Fleck e Lucas Pacheco
 
 # Recicla+
-Wiki do projeto Recicla+ — aplicativo de gamificação para incentivar a coleta seletiva e conectar cidadãos, estabelecimentos e pontos de coleta.
+Wiki do projeto Recicla+ — aplicativo que visa incentivar a coleta seletiva e conectar cidadãos, estabelecimentos e pontos de coleta.
 
 ## Visão Geral
-Recicla+ é um aplicativo mobile que incentiva a prática da coleta seletiva por meio de gamificação. Usuários acumulam pontos ao entregar corretamente materiais recicláveis em pontos de coleta parceiros. Os pontos podem ser trocados por descontos e benefícios em estabelecimentos locais parceiros.
+Recicla+ é um aplicativo mobile que incentiva a prática da coleta seletiva. Usuários acumulam pontos ao entregar corretamente materiais recicláveis em pontos de coleta parceiros. Os pontos podem ser trocados por descontos e benefícios em estabelecimentos locais parceiros.
 
 ## Apresentação da ideia principal do projeto
 
 * Conectar cidadãos e pontos de coleta.
-
-* Incentivar a reciclagem por gamificação.
 
 * Transformar resíduos em benefícios reais: usuários acumulam pontos que podem ser trocados por descontos e outras vantagens.
 
