@@ -58,7 +58,6 @@ A falta de sustentabilidade na sociedade atual é um desafio evidente. O descart
 * Flutter
 * Firebase Authentication
 * Cloud Firestore
-* Firebase Cloud Messaging
 
 ## Recompensas e Parcerias
 
